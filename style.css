@@ -1,0 +1,128 @@
+@charset "UTF-8";
+body {
+  background-color: #f0f0f0;
+  font-family: Verdana, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  color: darkblue;
+  text-transform: uppercase;
+}
+
+h2 {
+  color: darkblue;
+}
+
+.about {
+  background-color: lightgray;
+  padding: 20px;
+  width: 60%;
+  margin: 20px auto;
+}
+
+ul {
+  list-style-position: inside;
+  padding: 0;
+  display: block;
+  width: 100%;
+}
+
+.gallary .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.gallary .wrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  padding: 20px;
+}
+@media (max-width: 992px) {
+  .gallary .wrapper {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 700px) {
+  .gallary .wrapper {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+.gallary .card img {
+  width: 100%;
+  height: 250px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 0.5rem;
+}
+.gallary h2 {
+  font-size: 1.2rem;
+  margin: 10px 0;
+}
+
+.rpg-stats {
+  background: #222; /* Темний фон */
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.progress-bar {
+  background: #444; /* Сіра порожня смужка */
+  height: 20px;
+  width: 100%;
+  border-radius: 5px;
+  overflow: hidden;
+}
+@keyframes fillUp {
+  0% { 
+    width: 0%; 
+  }
+}
+
+.fill {
+  height: 100%;
+}
+
+.speed {
+  width: 80%;
+  background: #f1c40f;
+  animation: fillUp 1s ease-out;
+  animation-delay: 0.5s;
+  animation-fill-mode: backwards;
+}
+
+.passing {
+  width: 88%;
+  background: #3498db;
+  animation: fillUp 1s ease-out;
+  animation-delay: 0.5s;
+  animation-fill-mode: backwards;
+}
+
+.reaction {
+  width: 85%;
+  background: #e67e22;
+  animation: fillUp 1s ease-out;
+  animation-delay: 0.5s;
+  animation-fill-mode: backwards;
+}
+
+.love {
+  width: 100%;
+  background: #e74c3c;
+  animation: fillUp 2s ease-out;
+  animation-delay: 0.5s;
+  animation-fill-mode: backwards;
+}
+
+.stamina {
+  width: 60%;
+  background: #2ecc71;
+  animation: fillUp 1s ease-out;
+  animation-delay: 0.5s;
+  animation-fill-mode: backwards;
+}
